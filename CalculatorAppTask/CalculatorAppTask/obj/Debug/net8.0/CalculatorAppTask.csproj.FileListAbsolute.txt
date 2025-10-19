@@ -1,0 +1,14 @@
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\bin\Debug\net8.0\CalculatorAppTask.exe
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\bin\Debug\net8.0\CalculatorAppTask.deps.json
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\bin\Debug\net8.0\CalculatorAppTask.runtimeconfig.json
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\bin\Debug\net8.0\CalculatorAppTask.dll
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\bin\Debug\net8.0\CalculatorAppTask.pdb
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.AssemblyInfoInputs.cache
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.AssemblyInfo.cs
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.csproj.CoreCompileInputs.cache
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.dll
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\refint\CalculatorAppTask.dll
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.pdb
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\CalculatorAppTask.genruntimeconfig.cache
+C:\Users\Memmed\OneDrive\Desktop\tasks cff c#\CalculatorAppTask\CalculatorAppTask\obj\Debug\net8.0\ref\CalculatorAppTask.dll
